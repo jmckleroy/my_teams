@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-11-28T17:56:20.254Z",
+  "generated": "2026-12-02T07:33:12.273Z",
   "events": [
-    {
-      "id": "bayern-401884772",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "Bundesliga",
-      "session": null,
-      "title": "RB Leipzig at Bayern Munich",
-      "short_title": "RBL @ FCB",
-      "competitors": [
-        "RB Leipzig",
-        "Bayern Munich"
-      ],
-      "start_utc": "2026-10-17T16:30:00Z",
-      "venue": {
-        "name": "Allianz Arena",
-        "city": "München",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "USA Network",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884772/rb-leipzig-bayern-munich"
-    },
     {
       "id": "bayern-401915312",
       "sport": "Soccer",
