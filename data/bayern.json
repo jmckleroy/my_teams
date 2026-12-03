@@ -1,6 +1,6 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-02T07:33:12.273Z",
+  "generated": "2026-12-03T12:16:22.937Z",
   "events": [
     {
       "id": "bayern-401915312",
@@ -262,7 +262,7 @@
         "country": "Germany",
         "tz": "Europe/Berlin"
       },
-      "broadcast": null,
+      "broadcast": "Fandango",
       "source": "espn-soccer",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich"
     },
