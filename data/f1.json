@@ -1,7 +1,7 @@
 {
   "source": "jolpica-f1",
   "season": "2026",
-  "generated": "2026-12-03T12:16:21.996Z",
+  "generated": "2026-12-04T18:43:04.082Z",
   "events": [
     {
       "id": "f1-2026-r1-qualifying",
@@ -1066,6 +1066,44 @@
       "broadcast": "ESPN / ABC (US)",
       "source": "jolpica-f1",
       "source_url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix"
+    },
+    {
+      "id": "f1-2026-r23-qualifying",
+      "sport": "Formula 1",
+      "team": "Ferrari",
+      "competition": "FIA Formula 1 World Championship",
+      "session": "Qualifying",
+      "title": "Abu Dhabi Grand Prix — Qualifying",
+      "competitors": null,
+      "start_utc": "2026-12-05T14:00:00Z",
+      "venue": {
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "tz": "Asia/Dubai"
+      },
+      "broadcast": "ESPN / ABC (US)",
+      "source": "jolpica-f1",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+    },
+    {
+      "id": "f1-2026-r23-race",
+      "sport": "Formula 1",
+      "team": "Ferrari",
+      "competition": "FIA Formula 1 World Championship",
+      "session": "Race",
+      "title": "Abu Dhabi Grand Prix — Race",
+      "competitors": null,
+      "start_utc": "2026-12-06T13:00:00Z",
+      "venue": {
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "tz": "Asia/Dubai"
+      },
+      "broadcast": "ESPN / ABC (US)",
+      "source": "jolpica-f1",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
     }
   ]
 }
