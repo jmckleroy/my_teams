@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-04T18:43:05.239Z",
+  "generated": "2026-12-06T18:31:34.418Z",
   "events": [
-    {
-      "id": "bayern-401915312",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "UEFA Champions League",
-      "session": "League Phase",
-      "title": "Arsenal at Bayern Munich",
-      "short_title": "ARS @ FCB",
-      "competitors": [
-        "Arsenal",
-        "Bayern Munich"
-      ],
-      "start_utc": "2026-10-21T19:00:00Z",
-      "venue": {
-        "name": "Allianz Arena",
-        "city": "München",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "Paramount+ (US)",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915312/arsenal-bayern-munich"
-    },
     {
       "id": "bayern-401884759",
       "sport": "Soccer",

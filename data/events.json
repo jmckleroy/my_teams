@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T18:43:05.241Z",
+  "generated": "2026-12-06T18:31:34.421Z",
   "viewer_tz": "America/Chicago",
-  "count": 114,
+  "count": 113,
   "events": [
     {
       "id": "f1-2026-r1-qualifying",
@@ -1092,30 +1092,6 @@
       "broadcast": "Fox",
       "source": "espn-nfl",
       "source_url": "https://www.espn.com/nfl/game/_/gameId/401873003"
-    },
-    {
-      "id": "bayern-401915312",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "UEFA Champions League",
-      "session": "League Phase",
-      "title": "Arsenal at Bayern Munich",
-      "short_title": "ARS @ FCB",
-      "competitors": [
-        "Arsenal",
-        "Bayern Munich"
-      ],
-      "start_utc": "2026-10-21T19:00:00Z",
-      "venue": {
-        "name": "Allianz Arena",
-        "city": "München",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "Paramount+ (US)",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915312/arsenal-bayern-munich"
     },
     {
       "id": "f1-2026-r18-qualifying",
