@@ -1,6 +1,6 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-06T18:31:34.418Z",
+  "generated": "2026-12-08T21:45:01.671Z",
   "events": [
     {
       "id": "bayern-401884759",
@@ -264,7 +264,7 @@
       },
       "broadcast": "Paramount+ (US)",
       "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
+      "source_url": null
     },
     {
       "id": "bayern-401884707",
