@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-08T21:45:01.671Z",
+  "generated": "2026-12-10T00:35:32.402Z",
   "events": [
-    {
-      "id": "bayern-401884759",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "Bundesliga",
-      "session": null,
-      "title": "Bayern Munich at SC Freiburg",
-      "short_title": "FCB @ SCF",
-      "competitors": [
-        "Bayern Munich",
-        "SC Freiburg"
-      ],
-      "start_utc": "2026-10-25T16:30:00Z",
-      "venue": {
-        "name": "Europa-Park Stadion",
-        "city": "Freiburg im Breisgau",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "Fandango",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884759/bayern-munich-sc-freiburg"
-    },
     {
       "id": "bayern-401917035",
       "sport": "Soccer",
@@ -264,7 +240,7 @@
       },
       "broadcast": "Paramount+ (US)",
       "source": "espn-soccer",
-      "source_url": null
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich"
     },
     {
       "id": "bayern-401884707",
@@ -286,7 +262,7 @@
         "country": "Germany",
         "tz": "Europe/Berlin"
       },
-      "broadcast": null,
+      "broadcast": "Fandango",
       "source": "espn-soccer",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim"
     },
@@ -310,7 +286,7 @@
         "country": "Germany",
         "tz": "Europe/Berlin"
       },
-      "broadcast": null,
+      "broadcast": "Fandango",
       "source": "espn-soccer",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich"
     },
