@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-14T01:33:07.374Z",
+  "generated": "2026-12-16T04:38:45.893Z",
   "events": [
-    {
-      "id": "bayern-401884754",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "Bundesliga",
-      "session": null,
-      "title": "Borussia Dortmund at Bayern Munich",
-      "short_title": "DOR @ FCB",
-      "competitors": [
-        "Borussia Dortmund",
-        "Bayern Munich"
-      ],
-      "start_utc": "2026-10-31T17:30:00Z",
-      "venue": {
-        "name": "Allianz Arena",
-        "city": "München",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "CNBC / Fandango",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884754/borussia-dortmund-bayern-munich"
-    },
     {
       "id": "bayern-401915386",
       "sport": "Soccer",
