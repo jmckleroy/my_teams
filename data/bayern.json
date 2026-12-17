@@ -1,6 +1,6 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-16T04:38:45.893Z",
+  "generated": "2026-12-17T16:17:04.869Z",
   "events": [
     {
       "id": "bayern-401915386",
@@ -422,7 +422,7 @@
         "Bayern Munich",
         "FC Augsburg"
       ],
-      "start_utc": "2027-02-02T20:00:00Z",
+      "start_utc": "2027-02-03T19:45:00Z",
       "venue": {
         "name": "WWK Arena",
         "city": "Augsburg",
