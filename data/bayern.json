@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-17T16:17:04.869Z",
+  "generated": "2026-12-19T15:21:25.060Z",
   "events": [
-    {
-      "id": "bayern-401915386",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "UEFA Champions League",
-      "session": "League Phase",
-      "title": "Bayern Munich at Atlético Madrid",
-      "short_title": "FCB @ ATM",
-      "competitors": [
-        "Bayern Munich",
-        "Atlético Madrid"
-      ],
-      "start_utc": "2026-11-03T20:00:00Z",
-      "venue": {
-        "name": "Riyadh Air Metropolitano",
-        "city": "Madrid",
-        "region": null,
-        "country": "Spain",
-        "tz": "Europe/Madrid"
-      },
-      "broadcast": "Paramount+ (US)",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915386/bayern-munich-atletico-madrid"
-    },
     {
       "id": "bayern-401884740",
       "sport": "Soccer",
@@ -398,7 +374,7 @@
         "Schalke 04",
         "Bayern Munich"
       ],
-      "start_utc": "2027-01-30T20:00:00Z",
+      "start_utc": "2027-01-30T17:30:00Z",
       "venue": {
         "name": "Allianz Arena",
         "city": "München",
@@ -446,7 +422,7 @@
         "SV Elversberg",
         "Bayern Munich"
       ],
-      "start_utc": "2027-02-06T20:00:00Z",
+      "start_utc": "2027-02-07T14:30:00Z",
       "venue": {
         "name": "Allianz Arena",
         "city": "München",
@@ -470,7 +446,7 @@
         "Bayern Munich",
         "1. FC Union Berlin"
       ],
-      "start_utc": "2027-02-13T20:00:00Z",
+      "start_utc": "2027-02-13T14:30:00Z",
       "venue": {
         "name": "Stadion An der Alten Försterei",
         "city": "Berlin",
@@ -494,7 +470,7 @@
         "FC Augsburg",
         "Bayern Munich"
       ],
-      "start_utc": "2027-02-20T20:00:00Z",
+      "start_utc": "2027-02-20T14:30:00Z",
       "venue": {
         "name": "Allianz Arena",
         "city": "München",
