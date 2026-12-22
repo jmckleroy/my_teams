@@ -1,31 +1,7 @@
 {
   "source": "espn-soccer",
-  "generated": "2026-12-19T15:21:25.060Z",
+  "generated": "2026-12-22T17:23:12.568Z",
   "events": [
-    {
-      "id": "bayern-401884740",
-      "sport": "Soccer",
-      "team": "FC Bayern Munich",
-      "competition": "Bundesliga",
-      "session": null,
-      "title": "Bayern Munich at Mainz",
-      "short_title": "FCB @ M05",
-      "competitors": [
-        "Bayern Munich",
-        "Mainz"
-      ],
-      "start_utc": "2026-11-07T14:30:00Z",
-      "venue": {
-        "name": "MEWA ARENA",
-        "city": "Mainz",
-        "region": null,
-        "country": "Germany",
-        "tz": "Europe/Berlin"
-      },
-      "broadcast": "Fandango",
-      "source": "espn-soccer",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884740/bayern-munich-mainz"
-    },
     {
       "id": "bayern-401884736",
       "sport": "Soccer",
